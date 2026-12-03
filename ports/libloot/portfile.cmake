@@ -3,7 +3,7 @@ set(VCPKG_POLICY_DLLS_IN_STATIC_LIBRARY enabled)
 vcpkg_download_distfile(ARCHIVE
     URLS "https://github.com/loot/libloot/releases/download/${VERSION}/libloot-${VERSION}-win64.7z"
     FILENAME "libloot-${VERSION}-win64.7z"
-    SHA512 9f98954c5ef160c588a1c63aba2ee3fca02a8b078dcdc14957a1ea5c46c1aa89b21c59d03e41a0a707ce2609e6db2aa57de5c25010f23acf966cf7e104676ac3
+    SHA512 b96d1f03cee647a242a75a0200e4962d3181f6aca485ec76ac33d6fecd36b8c0873f3f1962829ab4e91bed3335d26be24e6086832401a46aa46c0cbafa33507b
 )
 
 vcpkg_extract_source_archive_ex(

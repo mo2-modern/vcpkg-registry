@@ -1,7 +1,7 @@
 {
   "default": {
     "7zip": {
-      "baseline": "26.02",
+      "baseline": "26.06",
       "port-version": 0
     },
     "asmjit": {
@@ -9,7 +9,7 @@
       "port-version": 0
     },
     "libloot": {
-      "baseline": "0.29.6",
+      "baseline": "0.29.8",
       "port-version": 0
     },
     "mo2-archive": {
