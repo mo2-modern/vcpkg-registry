@@ -24,7 +24,7 @@ of packages to your needs:
 
 | Port          | Description          |
 | ------------- | -------------------- |
-|`asmjit` | Fork of the official `asmjit` port to use a (very) old version of `asmjit` that is compatible with [USVFS](https://github.com/ModOrganizer2/usvfs). |
+| `asmjit` | The official `asmjit` port moved to a newer commit of upstream `asmjit` master, the one [USVFS](https://github.com/ModOrganizer2/usvfs) is ported to. |
 | `libloot` | Port for [libloot](https://github.com/loot/libloot), using the prebuilt release available. |
 | `mo2-cmake` | CMake utilities for ModOrganizer2 components, especially plugins. |
 | `mo2-dds-header` | Small port to bring the DirectXTex `DDS.h` header. |
